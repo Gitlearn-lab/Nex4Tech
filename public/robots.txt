@@ -1,0 +1,5 @@
+# The __SITE_URL__ placeholder is replaced automatically at build time.
+User-agent: *
+Allow: /
+
+Sitemap: __SITE_URL__/sitemap.xml

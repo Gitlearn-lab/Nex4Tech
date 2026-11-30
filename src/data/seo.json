@@ -1,0 +1,63 @@
+{
+  "siteName": "Nex4Tech Solution",
+  "defaultImage": "images/og-image.png",
+  "locale": "en_US",
+  "pages": {
+    "/": {
+      "title": "Nex4Tech Solution | AI, Cybersecurity & IT Solutions",
+      "description": "Nex4Tech Solution provides AI solutions, cybersecurity, enterprise IT infrastructure, cloud services, system integration, and managed IT services in Cambodia and international markets."
+    },
+    "/about": {
+      "title": "About Us | Nex4Tech Solution",
+      "description": "Learn about Nex4Tech Solution, a Cambodia-based provider of AI, cybersecurity and enterprise IT services — our vision, mission, values and delivery approach."
+    },
+    "/services": {
+      "title": "IT Services in Cambodia — AI, Cybersecurity, Cloud & Managed IT | Nex4Tech Solution",
+      "description": "Explore seven service divisions: AI solutions, cybersecurity and SOC, IT infrastructure and data center, cloud, managed IT services, implementation and IT consulting."
+    },
+    "/services/ai-solutions": {
+      "title": "AI Solutions & Automation in Cambodia | Nex4Tech Solution",
+      "description": "AI consulting, AI agents, chatbots, workflow automation, intelligent document processing and custom AI applications — implemented securely."
+    },
+    "/services/cybersecurity-soc": {
+      "title": "Cybersecurity & SOC Services — SIEM, Pentest, Firewall | Nex4Tech Solution",
+      "description": "SOC implementation, SIEM deployment, security monitoring, vulnerability assessment, penetration testing, firewall and endpoint security, and incident response."
+    },
+    "/services/infrastructure-data-center": {
+      "title": "IT Infrastructure & Data Center Services | Nex4Tech Solution",
+      "description": "Enterprise networking, servers, virtualization, storage, data center deployment, backup and recovery, and infrastructure optimization."
+    },
+    "/services/cloud-digital-transformation": {
+      "title": "Cloud Solutions & Digital Transformation | Nex4Tech Solution",
+      "description": "Cloud migration, Microsoft 365, hybrid cloud, cloud infrastructure, system integration and business process automation."
+    },
+    "/services/managed-it-services": {
+      "title": "Managed IT Services in Cambodia | Nex4Tech Solution",
+      "description": "Managed infrastructure and cybersecurity, network monitoring, system administration, helpdesk, preventive maintenance and SLA-based support."
+    },
+    "/services/it-implementation-support": {
+      "title": "IT Implementation & Support | Nex4Tech Solution",
+      "description": "IT project implementation, hardware and network deployment, software installation, remote and onsite support, and annual maintenance contracts."
+    },
+    "/services/it-consulting": {
+      "title": "IT Consulting in Cambodia | Nex4Tech Solution",
+      "description": "IT strategy, infrastructure assessment, enterprise architecture, IT governance, technology roadmaps, technical documentation and IT training."
+    },
+    "/solutions": {
+      "title": "Technology Solutions — SOC, Cloud, Network, DR | Nex4Tech Solution",
+      "description": "AI-powered automation, enterprise cybersecurity, Security Operations Center, enterprise networks, data center, cloud, backup and DR, ITSM and system integration."
+    },
+    "/industries": {
+      "title": "Industries We Serve | Nex4Tech Solution",
+      "description": "How Nex4Tech Solution supports banking, government, telecom, healthcare, education, manufacturing, retail, logistics, professional services and SMEs."
+    },
+    "/partners": {
+      "title": "Technology Ecosystem | Nex4Tech Solution",
+      "description": "The AI, cloud, cybersecurity, networking, infrastructure and enterprise software technologies Nex4Tech Solution designs vendor-neutral solutions with."
+    },
+    "/contact": {
+      "title": "Contact Us | Nex4Tech Solution",
+      "description": "Contact Nex4Tech Solution in Cambodia for AI, cybersecurity, IT infrastructure, cloud and managed IT services. Email info@nex4tech.com."
+    }
+  }
+}
