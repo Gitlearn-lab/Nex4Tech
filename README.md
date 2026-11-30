@@ -202,6 +202,12 @@ Remove any other A/AAAA/CNAME records on `@` and `www` that point elsewhere (for
 - No backend, database, API keys, passwords or secrets are in this repository. Keep it that way: everything in `src/` and `public/` is publicly visible.
 - `.env*` files are git-ignored. Any `VITE_*` value is **public** once built.
 - External links open with `rel="noopener noreferrer"`.
+- **Content Security Policy:** production pages carry a CSP `<meta>` tag (see `securityHeaders()` in `vite.config.ts`). It only allows scripts from this site, styles and fonts from this site and Google Fonts, form submissions to your configured form service, and the Google Maps embed. If you add a new external service (analytics, chat widget, video embed), add its domain there or the browser will block it.
+- **Referrer policy:** `strict-origin-when-cross-origin`, so full page addresses aren't leaked to other sites.
+- **Dependabot** (`.github/dependabot.yml`) opens weekly pull requests to keep npm packages and GitHub Actions up to date. Review and merge them; each merge redeploys the site.
+- **Repository settings** (enabled once): secret scanning and push protection, Dependabot alerts and security updates, and branch protection on `main` (no force-pushes or branch deletion).
+- **Your GitHub account:** turn on two-factor authentication (GitHub → Settings → Password and authentication). Anyone who controls the account controls the website.
+- **Licence:** the code is public only so it can be hosted for free. `LICENSE` reserves all rights; the Nex4Tech name, logo and content may not be reused without permission.
 - The Technology Partners page lists technology ecosystems only and carries a disclaimer. Don't add "Partner", "Certified" or "Authorized reseller" wording unless you hold that status in writing.
 
 ---
